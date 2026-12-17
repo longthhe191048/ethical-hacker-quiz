@@ -229,6 +229,7 @@ html:not(.kbd) .subj-btn:focus-visible,html:not(.kbd) #subjNav .tab:focus-visibl
 
     <div class="grp" style="--g:#2747C4"><div class="grp-h">Coursera</div><div class="grp-list">
       <button type="button" class="tab" data-tab="frs401c" data-scope="FRS401C" data-label="FRS401C · Đề FU" onclick="selectTab('frs401c')"><b>FRS401C</b><small>Đề thi FU</small></button>
+      <button type="button" class="tab" data-tab="iar401c" data-scope="IAR401C" data-label="IAR401C · Đề FU" onclick="selectTab('iar401c')"><b>IAR401C</b><small>Đề thi FU</small></button>
       <button type="button" class="tab" data-tab="pmg201c" data-scope="PMG201c" data-label="PMG201c · Quản lý dự án" onclick="selectTab('pmg201c')"><b>PMG201c</b><small>Quản lý dự án</small></button>
     </div></div>
   </nav>
@@ -240,6 +241,7 @@ html:not(.kbd) .subj-btn:focus-visible,html:not(.kbd) #subjNav .tab:focus-visibl
     <div class="panel" id="panel-ces202"><iframe title="CES202"    data-src="onthi-fu.html?subject=CES202"></iframe><div class="loading">Đang tải…</div></div>
     <div class="panel" id="panel-iap301"><iframe title="IAP301"    data-src="onthi-fu.html?subject=IAP301"></iframe><div class="loading">Đang tải…</div></div>
     <div class="panel" id="panel-frs401c"><iframe title="FRS401C" data-src="onthi-fu.html?subject=FRS401C"></iframe><div class="loading">Đang tải…</div></div>
+    <div class="panel" id="panel-iar401c"><iframe title="IAR401C" data-src="onthi-fu.html?subject=IAR401C"></iframe><div class="loading">Đang tải…</div></div>
     <div class="panel" id="panel-vnr"><iframe title="VNR" data-src="onthi-vnr.html?subject=VNR"></iframe><div class="loading">Đang tải…</div></div>
     <div class="panel" id="panel-hcm202"><iframe title="HCM202" data-src="onthi-hcm202.html?subject=HCM202"></iframe><div class="loading">Đang tải…</div></div>
     <div class="panel" id="panel-mln111"><iframe title="MLN111" data-src="onthi-mln111.html?subject=MLN111"></iframe><div class="loading">Đang tải…</div></div>
@@ -253,7 +255,7 @@ html:not(.kbd) .subj-btn:focus-visible,html:not(.kbd) #subjNav .tab:focus-visibl
 
 <script>
 function el(id){return document.getElementById(id)}
-const TABS=['hod402','hodfu','hod401','ces202','iap301','frs401c','spm401','vnr','hcm202','mln111','mln111pt','mln131','mln122','pmg201c'];
+const TABS=['hod402','hodfu','hod401','ces202','iap301','frs401c','iar401c','spm401','vnr','hcm202','mln111','mln111pt','mln131','mln122','pmg201c'];
 const DESK=window.matchMedia?matchMedia('(min-width:900px)'):null;
 
 /* ---- theme: the switch in this header is the only one; every loaded page follows it live ---- */
